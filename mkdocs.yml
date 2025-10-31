@@ -1,0 +1,6 @@
+site_name: My Informational Site
+site_description: A simple site built from Markdown using MkDocs
+theme:
+  name: mkdocs
+nav:
+  - Home: index.md
